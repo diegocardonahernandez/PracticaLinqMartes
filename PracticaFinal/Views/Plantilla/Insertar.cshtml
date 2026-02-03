@@ -1,0 +1,61 @@
+﻿<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">Gestión de Plantilla</h5>
+        </div>
+
+        <div class="card-body">
+            <form method="post">
+
+                <div class="row mb-3">
+                    <div class="col-md-4">
+                        <label for="HospitalCod" class="form-label">Código Hospital</label>
+                        <input type="number" class="form-control" id="HospitalCod" name="HospitalCod" required />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="SalaCod" class="form-label">Código Sala</label>
+                        <input type="number" class="form-control" id="SalaCod" name="SalaCod" required />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label for="EmpleadoNo" class="form-label">Número Empleado</label>
+                        <input type="number" class="form-control" id="EmpleadoNo" name="EmpleadoNo" required />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="Apellido" class="form-label">Apellido</label>
+                    <input type="text" class="form-control" id="Apellido" name="Apellido" required />
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="Funcion" class="form-label">Función</label>
+                        <input type="text" class="form-control" id="Funcion" name="Funcion" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="T" class="form-label">Turno</label>
+                        <input type="text" class="form-control" id="T" name="T" />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label for="Salario" class="form-label">Salario</label>
+                        <input type="number" class="form-control" id="Salario" name="Salario" />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-end gap-2">
+                    <a href="/Plantilla/Index" class="btn btn-outline-secondary">
+                        Cancelar
+                    </a>
+                    <button type="submit" class="btn btn-primary">
+                        Insertar
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>

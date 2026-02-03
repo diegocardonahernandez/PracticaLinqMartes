@@ -1,0 +1,35 @@
+﻿@model DatosPLantilla
+@{
+    List<string> funcioneslist = ViewBag.FUNCIONES as List<string>;
+}
+
+<div class="container d-flex justify-content-center mt-5">
+    <div class="card shadow-sm p-4" style="min-width: 350px;">
+        <form method="post">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Función</label>
+                <select name="funcion" class="form-select">
+                    @foreach (string funcion in funcioneslist)
+                    {
+                        <option value="@funcion">@funcion</option>
+                    }
+                </select>
+            </div>
+
+            <div class="d-grid">
+                <input type="submit"
+                       value="Buscar empleados"
+                       class="btn btn-secondary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+    @if(Model != null)
+{
+    <ul>
+        <li>@Model.MaximoSalairo</li>
+        <li>@Model.SumaSalarial</li>
+        <li>@Model.MediaSalarial</li>
+    </ul>
+}

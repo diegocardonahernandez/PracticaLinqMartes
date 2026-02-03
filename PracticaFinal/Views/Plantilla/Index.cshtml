@@ -1,0 +1,54 @@
+﻿@model List<Plantilla>
+
+<h2 class="text-center p-2">PLANTILLA CRUD</h2>
+
+@if (Model != null)
+{
+    <table class="align-content-center table table-bordered table-secondary">
+        <thead>
+            <tr>
+                <th>HOSPTAL_COD</th>
+                <th>SALA_COD</th>
+                <th>EMPLEADO_NO</th>
+                <th>APELLIDO</th>
+                <th>FUNCION</th>
+                <th>T</th>
+                <th>SALARIO</th>
+                <th>ACCIONES</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Plantilla plantilla in Model)
+            {
+                <tr>
+                    <td>@plantilla.HospitalCod</td>
+                    <td>@plantilla.SalaCod</td>
+                    <td>@plantilla.EmpleadoNo</td>
+                    <td>@plantilla.Apellido</td>
+                    <td>@plantilla.Funcion</td>
+                    <td>@plantilla.T</td>
+                    <td>@plantilla.Salario</td>
+                    <td>
+                        <a class="btn btn-outline-success"
+                           asp-controller="Plantilla" asp-action="Details" asp-route-EmpleadoNo="@plantilla.EmpleadoNo">
+                            Detalles
+                        </a>
+                        <a class=" btn btn-outline-danger"
+                           asp-controller="Plantilla" asp-action="Eliminar" asp-route-EmpleadoNo="@plantilla.EmpleadoNo">
+                            Eliminar
+                        </a>
+                        <a class="btn btn-outline-primary"
+                        asp-controller="Plantilla" asp-action="Editar" asp-route-EmpleadoNo="@plantilla.EmpleadoNo">
+                        Editar
+                    </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <div class="align-content-center p-2">
+        <a class="btn btn-secondary d-grid"
+           asp-controller="Plantilla" asp-action="Insertar">
+           Añadir Nuevo Departamento</a>
+    </div>
+}

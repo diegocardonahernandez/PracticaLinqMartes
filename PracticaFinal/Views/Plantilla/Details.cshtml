@@ -1,0 +1,20 @@
+﻿@model Plantilla
+
+
+<h4 class="text-center">DETALLES DE LA  PLANTILLA</h4>
+
+<div class="d-flex w-100 justify-content-center">
+    <div class="card align-content-center" style="width: 18rem;">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Apellido</h5>
+            <p class="card-text">Nº Hospital: @Model.HospitalCod </p>
+        </div>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">Nº Sala: @Model.SalaCod</li>
+            <li class="list-group-item">Empleado NO: @Model.EmpleadoNo / Apellido: @Model.Apellido</li>
+            <li class="list-group-item">Funcion: @Model.Funcion</li>
+            <li class="list-group-item">Turno: @Model.T</li>
+            <li class="list-group-item">Salario: @Model.Salario</li>
+        </ul>
+    </div>
+</div>

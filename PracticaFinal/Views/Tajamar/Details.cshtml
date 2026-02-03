@@ -1,0 +1,66 @@
+﻿@model DatosUsuarioTajamarDeportes
+
+<div class="container mt-4">
+    <div class="card border-danger">
+        <div class="card-header bg-danger text-white">
+            <h3>Detalles del Alumno</h3>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    @if (!string.IsNullOrEmpty(Model.Imagen))
+                    {
+                        <img src="@Model.Imagen" alt="@Model.Nombre @Model.Apellido" class="img-fluid rounded border border-danger" />
+                    }
+                    else
+                    {
+                        <div class="alert alert-secondary">Sin imagen</div>
+                    }
+                </div>
+                <div class="col-md-8">
+                    <h4 class="text-danger mb-3">@Model.Nombre @Model.Apellido</h4>
+                    
+                    <div class="mb-3">
+                        <label class="fw-bold text-danger">Email:</label>
+                        <p>@Model.Email</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold text-danger">Curso:</label>
+                        <p>@Model.NombreCurso</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold text-danger">Actividad:</label>
+                        <p>@Model.NombreActividad</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold text-danger">Fecha de Inscripción:</label>
+                        <p>@Model.FehcaInscripcion.ToString("dd/MM/yyyy")</p>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="fw-bold text-danger">¿Quiere ser Capitán?:</label>
+                        <p>
+                            @if (Model.QuiereCapitan)
+                            {
+                                <span class="badge bg-success">Sí</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">No</span>
+                            }
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a asp-controller="Tajamar" asp-action="Index" class="btn btn-danger">
+                    <i class="bi bi-arrow-left"></i> Volver al listado
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,83 @@
+﻿@model Plantilla
+
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">Gestión de Plantilla</h5>
+        </div>
+
+        <div class="card-body">
+            <form method="post">
+
+                <div class="row mb-3">
+                    <div class="col-md-4">
+                        <label class="form-label">Código Hospital</label>
+                        <input type="number" class="form-control"
+                               name="HospitalCod"
+                               value="@Model?.HospitalCod" required />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Código Sala</label>
+                        <input type="number" class="form-control"
+                               name="SalaCod"
+                               value="@Model?.SalaCod" required />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Número Empleado</label>
+                        <input type="number" class="form-control"
+                               name="EmpleadoNo"
+                               value="@Model?.EmpleadoNo"
+                               readonly />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Apellido</label>
+                    <input type="text" class="form-control"
+                           name="Apellido"
+                           value="@Model?.Apellido"
+                           required />
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Función</label>
+                        <input type="text" class="form-control"
+                               name="Funcion"
+                               value="@Model?.Funcion"
+                               required />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Turno</label>
+                        <input type="text" class="form-control"
+                               name="T"
+                               value="@Model?.T"
+                               maxlength="1"
+                               required />
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label">Salario</label>
+                        <input type="number" class="form-control"
+                               name="Salario"
+                               value="@Model?.Salario"
+                               required />
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-end gap-2">
+                    <a asp-action="Index" class="btn btn-outline-secondary">
+                        Cancelar
+                    </a>
+                    <button type="submit" class="btn btn-primary">
+                        Guardar
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
