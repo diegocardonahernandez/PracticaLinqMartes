@@ -69,7 +69,7 @@ namespace PracticaFinal.Repositories
                 Email = row.Field<string>("EMAIL"),
                 Imagen = row.Field<string>("IMAGEN"),
                 NombreCurso = row.Field<string>("Nombre_Curso"),
-                NombreActividad = row.Field<string>("Nombre_Actividad"),
+                NombreActividad = row.Field<string>("Nombre_Activiedad"),
                 FehcaInscripcion = row.Field<DateTime>("fecha_inscripcion"),
                 QuiereCapitan = row.Field<Boolean>("quiere_ser_capitan")
 
